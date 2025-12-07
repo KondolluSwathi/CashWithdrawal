@@ -1,0 +1,22 @@
+.text {
+  color: #c4c4c4;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.button {
+  background-color: #382f5a;
+  color: #c4c4c4;
+  border: 1px, solid, #c4c4c4;
+  width: 200px;
+  border-radius: 4px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  margin: 15px;
+}
+
+.list-item {
+  list-style-type: none;
+}

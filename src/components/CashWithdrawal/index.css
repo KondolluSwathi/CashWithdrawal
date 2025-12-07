@@ -1,0 +1,98 @@
+.bg-container {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  background-color: #150b3e;
+  width: 550px;
+  font-family: 'Roboto';
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.profile-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+}
+
+.profile {
+  background-color: #c7d2fe;
+  color: #7c3aed;
+  border-radius: 60px;
+  text-align: center;
+  height: 50px;
+  width: 50px;
+  font-weight: 800;
+  padding-top: 15px;
+  font-size: 20px;
+}
+
+.profile-name {
+  color: #d4d2db;
+  font-size: 20px;
+  margin-left: 18px;
+}
+
+.balance-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-right: 25px;
+  margin-left: 25px;
+}
+
+.description {
+  color: #585076;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.rupees-text {
+  color: #585076;
+  font-size: 16px;
+}
+
+.amount {
+  color: #c4c4c4;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.withdrawal-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-left: 30px;
+}
+
+.text {
+  color: #c4c4c4;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.button {
+  background-color: #382f5a;
+  color: #c4c4c4;
+  border: 1px, solid, #c4c4c4;
+  border-radius: 4px;
+  font-size: 22px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+}
+
+.list-container {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
